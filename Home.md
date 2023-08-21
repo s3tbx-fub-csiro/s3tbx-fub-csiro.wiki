@@ -1,1 +1,1 @@
-The grass is always greener on the other side of the pier!
+The water is always less turbid on the other side of the jetty!
