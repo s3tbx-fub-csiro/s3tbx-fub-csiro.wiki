@@ -1,6 +1,10 @@
 The water is always less turbid on the other side of the jetty!
 
 Math inline:  $\sqrt{3x-1}+(1+x)^2$
+<br>
+<br>
+<br>
+
 
 Math as a block
 **The Cauchy-Schwarz Inequality**
